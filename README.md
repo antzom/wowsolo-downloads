@@ -13,6 +13,7 @@ A local world for solo play and friends on Windows.
 | Графика / Graphics · 0.2.1 | 14.32 GB | [Torrent](https://github.com/antzom/wowsolo-downloads/releases/download/graphics-v0.2.1/WoWSolo-Graphics-0.2.1.zip.torrent) | [SHA-256](https://github.com/antzom/wowsolo-downloads/releases/download/graphics-v0.2.1/WoWSolo-Graphics-0.2.1.zip.sha256) |
 | Расы и классы / Race & class patch · 0.3.1 | 41 KB | [ZIP](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-RaceClass-Patch-0.3.1.zip) · [Torrent](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-RaceClass-Patch-0.3.1.zip.torrent) | [SHA-256](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-RaceClass-Patch-0.3.1.zip.sha256) |
 | Патч «5000 ботов» / Bots5000 patch | 10 MB | [ZIP](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-0.01-Bots5000-Patch.zip) | [SHA-256](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-0.01-Bots5000-Patch.zip.sha256) |
+| Восстановление рейда / Raid recovery patch | 13 MB | [ZIP](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-0.01-RaidRecovery-Patch.zip) | [SHA-256](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-0.01-RaidRecovery-Patch.zip.sha256) |
 
 Для торрентов нужен активный раздающий. Размер в таблице относится к архиву.  
 Torrent downloads require an active seeder. The sizes listed are for the archives.
@@ -25,5 +26,7 @@ Torrent downloads require an active seeder. The sizes listed are for the archive
 - **Патч «5000 ботов» / Bots5000 patch.** Для прежней установки с лаунчером 0.1.19. В серверной сборке 0.1.20 этот лимит уже включён. For launcher 0.1.19 installations. Server release 0.1.20 already includes this limit.
 
 - **Расы и классы / Race & class patch.** Для русской сборки WoW Solo 3.3.5a. Выберите дополнительные сочетания и при желании включите наставницу в домах гильдий. В ZIP есть установщик с откатом и инструкция. For the Russian 3.3.5a build. Choose optional race/class combinations and a guild-house trainer. Setup and rollback are included.
+
+- **Восстановление рейда / Raid recovery patch.** Для WoW Solo 0.01, в том числе с предыдущим патчем механик. Остановите сервер, распакуйте ZIP и запустите `WoWSolo-RaidRecovery-Setup.exe`. Для отката запустите `RaidRecoveryPatch/unins000.exe` из папки WoW Solo. Stop the server, extract the ZIP, then run the installer. To roll back, run `RaidRecoveryPatch/unins000.exe` from the WoW Solo folder. [Исходники / Source](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-0.01-RaidRecovery-Source.zip) · [SHA-256](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-0.01-RaidRecovery-Source.zip.sha256).
 
 [Материалы проекта / Media kit](https://github.com/antzom/wowsolo-downloads/releases/download/v0.01-downloads/WoWSolo-ByRutGame-Media.zip)
